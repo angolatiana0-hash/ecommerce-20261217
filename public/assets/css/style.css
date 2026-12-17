@@ -1,0 +1,574 @@
+/* Base & typographie */
+body {
+  margin: 0;
+  background: #F5EFE6;
+  color: #1F1B16;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #B4472B;
+}
+
+.site-wrapper {
+  background: #F5EFE6;
+  color: #1F1B16;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+/* Bandeau d'annonce */
+.announcement-bar {
+  background: #1F1B16;
+  color: #F5EFE6;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 12px 24px;
+}
+
+/* Header & Navigation */
+.site-header {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 22px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+
+.site-logo {
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: -0.01em;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.site-nav a {
+  padding: 10px 0;
+}
+
+.cart-btn {
+  border: 1.5px solid #1F1B16;
+  border-radius: 999px;
+  padding: 11px 22px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Section Hero */
+.hero {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 48px 40px 96px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr));
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.hero-kicker {
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #B4472B;
+  font-weight: 700;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 400;
+  font-size: 76px;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+}
+
+.hero-title em {
+  color: #B4472B;
+  font-weight: 400;
+}
+
+.hero-text {
+  margin: 0;
+  font-size: 19px;
+  max-width: 460px;
+  color: #4A433A;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  align-items: center;
+}
+
+.btn-primary {
+  background: #B4472B;
+  color: #fff;
+  border-radius: 999px;
+  padding: 16px 32px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.btn-primary:hover {
+  color: #fff;
+  opacity: 0.92;
+}
+
+.link-underline {
+  font-weight: 700;
+  border-bottom: 2px solid #1F1B16;
+  padding: 6px 0;
+}
+
+.hero-visual {
+  position: relative;
+  height: 640px;
+}
+
+.hero-img-main {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 68%;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 999px 999px 0 0;
+}
+
+.hero-img-circle {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid #F5EFE6;
+}
+
+.hero-img-small {
+  position: absolute;
+  left: 6%;
+  top: 40px;
+  width: 150px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.hero-badge {
+  position: absolute;
+  right: -4px;
+  bottom: 34px;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background: #B4472B;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: italic;
+  font-size: 19px;
+  line-height: 1.15;
+  padding: 12px;
+  box-sizing: border-box;
+  transform: rotate(-10deg);
+}
+
+/* Bandeau vert des univers */
+.categories-strip {
+  background: #4F5B3A;
+  color: #F5EFE6;
+  overflow: hidden;
+}
+
+.categories-strip-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 34px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 40px;
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: italic;
+  font-size: 40px;
+}
+
+/* Grille "Quatre façons de s'habiller" */
+.univers-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 112px 40px 40px;
+}
+
+.univers-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px 40px;
+  margin-bottom: 56px;
+}
+
+.section-title {
+  margin: 0;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 400;
+  font-size: 52px;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+.univers-desc {
+  margin: 0;
+  max-width: 380px;
+  color: #4A433A;
+}
+
+.univers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.univers-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.univers-card.offset {
+  margin-top: 56px;
+}
+
+.univers-card img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  border-radius: 999px 999px 0 0;
+}
+
+.univers-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.univers-name {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 28px;
+}
+
+.univers-index {
+  font-size: 13px;
+  color: #6B6358;
+}
+
+/* Section "Les nouveautés" */
+.nouveautes-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 96px 40px 40px;
+}
+
+.nouveautes-title {
+  margin: 0 0 56px;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 400;
+  font-size: 52px;
+  letter-spacing: -0.02em;
+}
+
+.category-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 24px;
+  padding: 40px 0;
+  border-top: 1.5px solid #1F1B16;
+}
+
+.category-row:last-child {
+  border-bottom: 1.5px solid #1F1B16;
+}
+
+.category-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.category-intro h3 {
+  margin: 0;
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 40px;
+}
+
+.category-intro p {
+  margin: 0;
+  color: #4A433A;
+  font-size: 15px;
+}
+
+.category-intro a {
+  font-weight: 700;
+  border-bottom: 2px solid #1F1B16;
+  align-self: flex-start;
+  padding: 6px 0;
+  font-size: 14px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 370/390;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.product-name {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 20px;
+}
+
+.product-price {
+  font-weight: 700;
+}
+
+/* Bannière Maroquinerie */
+.feature-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 72px 40px;
+}
+
+.feature-box {
+  background: #4F5B3A;
+  color: #F5EFE6;
+  border-radius: 28px;
+  padding: 56px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 48px;
+  align-items: center;
+}
+
+.feature-content {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.feature-kicker {
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #E9C9A8;
+}
+
+.feature-text {
+  margin: 0;
+  max-width: 420px;
+  font-size: 17px;
+}
+
+.btn-light {
+  align-self: flex-start;
+  background: #F5EFE6;
+  color: #1F1B16;
+  border-radius: 999px;
+  padding: 15px 30px;
+  font-weight: 700;
+}
+
+.feature-images {
+  display: flex;
+  gap: 20px;
+}
+
+.feature-images img {
+  flex: 1;
+  min-width: 0;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  border-radius: 999px 999px 0 0;
+}
+
+.feature-images img.offset {
+  margin-top: 48px;
+}
+
+/* Newsletter */
+.newsletter-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 40px 112px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.newsletter-title {
+  margin: 0;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  max-width: 760px;
+}
+
+.newsletter-title em {
+  color: #B4472B;
+}
+
+.newsletter-text {
+  margin: 0;
+  color: #4A433A;
+  max-width: 460px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  width: 100%;
+  max-width: 560px;
+}
+
+.sr-only {
+  position: absolute;
+  left: -9999px;
+}
+
+.newsletter-input {
+  flex: 1 1 280px;
+  min-width: 0;
+  height: 56px;
+  box-sizing: border-box;
+  border: 1.5px solid #1F1B16;
+  border-radius: 999px;
+  background: transparent;
+  padding: 0 24px;
+  font: inherit;
+  font-size: 16px;
+  color: #1F1B16;
+}
+
+.newsletter-btn {
+  height: 56px;
+  background: #1F1B16;
+  color: #F5EFE6;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 32px;
+  font: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Footer */
+.site-footer {
+  background: #1F1B16;
+  color: #E8E0D2;
+}
+
+.footer-grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 80px 40px 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 40px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.footer-col.brand {
+  gap: 14px;
+}
+
+.footer-logo {
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 32px;
+  color: #F5EFE6;
+}
+
+.footer-col p {
+  margin: 0;
+  font-size: 14px;
+  max-width: 260px;
+}
+
+.footer-col b {
+  color: #F5EFE6;
+  font-size: 15px;
+}
+
+.footer-col a {
+  padding: 4px 0;
+}
+
+.footer-bottom {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px 40px;
+  font-size: 13px;
+  color: #B9B0A0;
+}
